@@ -1,0 +1,41 @@
+
+.char-options {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+
+}
+
+.char-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #000;
+    background: #fff;
+    cursor: pointer;
+    font-size: 16px;
+     box-shadow: 0 0 0 rgba(106,90,205,0);
+
+    font-family: 'Jura', sans-serif;
+
+     transition: all 0.5s ease;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+     outline: none;
+
+}
+
+.char-btn.active {
+    background: #000;
+    color: #fff;
+}
+
+.char-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 12px rgba(106,90,205,.8);
+    border: #fff 1px solid;
+
+}

@@ -1,0 +1,42 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 50px;
+    position: relative;
+    transform: translateY(-45%);
+
+    /* Hitbox */
+    border: rgba(255, 0, 0, 0) 1px solid;
+    border-radius: 10px;
+
+}
+
+
+
+.actions {
+    display: flex;
+    align-items: center;
+}
+
+.titleContainer {
+    border: solid rgba(0, 0, 255, 0) 1px;
+}
+
+
+.container,
+.key-Output,
+.titleContainer {
+    position: relative;
+    z-index: 2;
+}
+
+@media (max-width: 720px) {
+
+    .container {
+        max-width: 380px;
+        padding: 30px 15px;
+
+    }
+}
