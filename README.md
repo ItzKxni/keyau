@@ -59,3 +59,6 @@ response:
 - No data is stored
 - Designed with simplicity and usability in mind
 
+
+Test local:
+http://127.0.0.1:5000
