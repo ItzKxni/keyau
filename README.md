@@ -25,7 +25,7 @@ https://keyau.onrender.com
 ## How to run locally
 
 ```bash
-git clone https://github.com/your-username/keyau.git
+git clone https://github.com/ItzKxni/keyau.git
 cd keyau
 
 python -m venv venv
